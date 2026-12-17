@@ -1,0 +1,146 @@
+.experience-grid,
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.experience-card,
+.certification-card {
+  background: var(--card);
+  border: 1px solid rgba(148,163,184,0.15);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.experience-card {
+  border-left: 3px solid var(--accent);
+  text-align: left;
+}
+
+.experience-card:hover,
+.certification-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(56,189,248,0.5);
+}
+
+.experience-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.experience-heading h3 {
+  margin-bottom: 0.25rem;
+}
+
+.experience-company,
+.experience-date,
+.certification-date {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.experience-date,
+.certification-date {
+  white-space: nowrap;
+}
+
+.experience-type {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.experience-points {
+  display: grid;
+  gap: 0.65rem;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.experience-points li::marker {
+  color: var(--accent);
+}
+
+.experience-card p:not(.experience-company) {
+  font-size: 0.9rem;
+}
+
+.experience-card code {
+  color: var(--text);
+  font-size: 0.85em;
+}
+
+.experience-card .project-tags {
+  margin-top: 1.1rem;
+}
+
+.subsection-heading {
+  max-width: 1000px;
+  margin: 3.5rem auto 1.5rem;
+  text-align: center;
+}
+
+.subsection-heading h3 {
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.certifications-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.certification-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  text-align: left;
+}
+
+.certification-card h3 {
+  font-size: 0.98rem;
+}
+
+.certification-card p {
+  font-size: 0.82rem;
+  margin-bottom: 0.4rem;
+}
+
+.certification-icon {
+  color: var(--accent);
+  font-size: 1.35rem;
+  margin-top: 0.15rem;
+}
+
+@media (max-width: 900px) {
+  .certifications-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .experience-grid,
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-card,
+  .certification-card {
+    padding: 1.25rem;
+  }
+
+  .experience-heading {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .experience-date {
+    white-space: normal;
+  }
+}

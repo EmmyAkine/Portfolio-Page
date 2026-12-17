@@ -21,6 +21,7 @@
     <link rel="stylesheet" href="Styles/about-style.css">
     <link rel="stylesheet" href="Styles/footer-styles.css">
     <link rel="stylesheet" href="Styles/contact-style.css">
+    <link rel="stylesheet" href="Styles/experience-certifications-style.css">
 
     <link rel="icon" type="image/png" href="Asset/Images/favicon.png">
 
@@ -51,6 +52,7 @@
           <a href="#about" title="About"><i class="fa-solid fa-user"></i></a>
           <a href="#tech" title="Skills"><i class="fa-solid fa-code"></i></a>
           <a href="#projects" title="Work"><i class="fa-solid fa-briefcase"></i></a>
+          <a href="#experience" title="Experience"><i class="fa-solid fa-user-tie"></i></a>
           <a href="#contact" title="Contact"><i class="fa-solid fa-envelope"></i></a>
           <i class="fa-solid fa-circle-half-stroke theme-toggle" id="themeToggle"></i>
         </div>
@@ -463,31 +465,120 @@
       </section>
 
       <!-- EXPERIENCE & LEADERSHIP -->
-       <!--
       <section id="experience">
         <div class="section-header">
+          <small>Work & Leadership</small>
           <h2>Experience</h2>
         </div>
-        <div class="grid grid-2">
-          <div class="card">
-            <h3>SIWES – Works Department (Maintenance Unit)</h3>
-            <p>
-              Hands‑on industrial training involving electrical maintenance,
-              troubleshooting, and applied engineering practices.
-            </p>
-          </div>
 
-          <div class="card">
-            <h3>President – Impact Leaders Club (ILC), FUOYE</h3>
-            <p>
-              Led initiatives, coordinated members, and managed digital campaigns
-              including Instagram content strategy and branding.
-            </p>
-          </div>
+        <div class="experience-grid">
+          <article class="experience-card">
+            <div class="experience-heading">
+              <div>
+                <h3>Unity Game Developer Intern</h3>
+                <p class="experience-company">Resengal Studio · Remote</p>
+              </div>
+              <span class="experience-date">Apr 2026 - Sep 2026</span>
+            </div>
+            <ul class="experience-points">
+              <li>Contributed to two Unity titles, <em>Fearman 2</em> and <em>Room 714</em>, within Git version-control workflows.</li>
+              <li>Built in-game store and settings systems for <em>Fearman 2</em>.</li>
+              <li>Implemented shadow spawner and jump scare features, and provided game design input for <em>Room 714</em>.</li>
+            </ul>
+            <div class="project-tags"><span>Unity</span><span>C#</span><span>Git</span></div>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-heading">
+              <div>
+                <h3>Gameplay Programmer <span class="experience-type">(Indie Team)</span></h3>
+                <p class="experience-company">Legend of Naraina · Remote</p>
+              </div>
+              <span class="experience-date">Mar 2026 - Aug 2026</span>
+            </div>
+            <ul class="experience-points">
+              <li>Implemented modular ability classes and gameplay features in C# for an indie team title.</li>
+              <li>Imported and verified rigging on 3D assets to ensure clean animation readiness in Unity.</li>
+              <li>Built direct screen-drawn health bar visuals with Unity's <code>MaskableGraphic</code> class.</li>
+            </ul>
+            <div class="project-tags"><span>C#</span><span>Unity</span><span>UI Systems</span></div>
+          </article>
+        </div>
+
+        <div class="subsection-heading">
+          <h3>Leadership & Volunteering</h3>
+        </div>
+
+        <div class="experience-grid">
+          <article class="experience-card">
+            <div class="experience-heading">
+              <div>
+                <h3>President</h3>
+                <p class="experience-company">Impact Leaders Club, FUOYE Chapter</p>
+              </div>
+              <span class="experience-date">Oct 2024 - Oct 2025</span>
+            </div>
+            <p>Led a chapter of student leaders, coordinating team projects, driving community initiatives, and managing operations across multiple working groups.</p>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-heading">
+              <div>
+                <h3>Assistant Director, Projects & Operations</h3>
+                <p class="experience-company">Impact Leaders Club, FUOYE Chapter</p>
+              </div>
+              <span class="experience-date">Dec 2023 - Oct 2024</span>
+            </div>
+            <p>Planned and executed club projects and operational activities while developing cross-functional coordination and stakeholder communication skills.</p>
+          </article>
         </div>
       </section>
 
-      -->
+      <!-- CERTIFICATIONS & TRAINING -->
+      <section id="certifications">
+        <div class="section-header">
+          <small>Continuous Learning</small>
+          <h2>Certifications & Training</h2>
+        </div>
+
+        <div class="certifications-grid">
+          <article class="certification-card">
+            <i class="fa-solid fa-certificate certification-icon"></i>
+            <div>
+              <h3>Foundational C# with Microsoft</h3>
+              <p>freeCodeCamp / Microsoft</p>
+              <span class="certification-date">July 2026</span>
+            </div>
+          </article>
+
+          <article class="certification-card">
+            <i class="fa-solid fa-gamepad certification-icon"></i>
+            <div>
+              <h3>Unity Junior Programmer</h3>
+              <p>Unity Technologies</p>
+              <span class="certification-date">July 2026</span>
+            </div>
+          </article>
+
+          <article class="certification-card">
+            <i class="fa-solid fa-cubes certification-icon"></i>
+            <div>
+              <h3>Unity Essentials</h3>
+              <p>Unity Technologies</p>
+              <span class="certification-date">July 2026</span>
+            </div>
+          </article>
+
+          <article class="certification-card">
+            <i class="fa-solid fa-code certification-icon"></i>
+            <div>
+              <h3>C# / Software Development Training</h3>
+              <p>Bincom Solutions</p>
+              <span class="certification-date">Training</span>
+            </div>
+          </article>
+        </div>
+      </section>
 
       <!-- CONTACT -->
       <section id="contact">
@@ -553,6 +644,12 @@
             </li>
             <li>
               <a class="footer-list-item" href="#projects">Projects</a>
+            </li>
+            <li>
+              <a class="footer-list-item" href="#experience">Experience</a>
+            </li>
+            <li>
+              <a class="footer-list-item" href="#certifications">Certifications</a>
             </li>
             <li>
               <a class="footer-list-item" href="#contact">Contact</a>
